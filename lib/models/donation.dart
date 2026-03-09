@@ -3,17 +3,21 @@ class Donation {
   final String donorName;
   final String address;
   final String foodDescription;
-  final String ngo;
+  final String quantity;
   final String phone;
+  final String expireDate;
   bool accepted;
+  String? message;
 
   Donation({
     required this.id,
     required this.donorName,
     required this.address,
     required this.foodDescription,
-    required this.ngo,
+    required this.quantity,
     required this.phone,
+    required this.expireDate,
     this.accepted = false,
+    this.message,
   });
 }
